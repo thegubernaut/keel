@@ -1,7 +1,19 @@
-# Gubernaut Keel
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
+    <img src=".github/assets/logo-light.svg" alt="" width="72" height="72">
+  </picture>
+</p>
 
-**Gubernaut Keel tells your program when its AI agent is stuck in an expensive loop, running
-directly inside your own JavaScript, TypeScript or Rust program.**
+<h1 align="center">Gubernaut Keel</h1>
+
+<p align="center"><b>Gubernaut Keel tells your program when its AI agent is stuck in an expensive loop, running directly inside your own JavaScript, TypeScript or Rust program.</b></p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@gubernaut/core"><img alt="npm" src="https://img.shields.io/npm/v/%40gubernaut%2Fcore?label=%40gubernaut%2Fcore&color=14307A"></a>
+  <a href="https://crates.io/crates/gubernaut-core"><img alt="crates.io" src="https://img.shields.io/crates/v/gubernaut-core?label=gubernaut-core&color=14307A"></a>
+  <a href="LICENSE"><img alt="Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-555555"></a>
+</p>
 
 It installs as the package `@gubernaut/core` for JavaScript and TypeScript, and as the crate
 `gubernaut-core` for Rust. This repository is a full copy of the
