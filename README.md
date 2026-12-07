@@ -7,7 +7,7 @@
 
 <h1 align="center">Gubernaut Keel</h1>
 
-<p align="center"><b>Gubernaut Keel tells your program when its AI agent is stuck in an expensive loop, running directly inside your own JavaScript, TypeScript or Rust program.</b></p>
+<p align="center"><b>Gubernaut Keel runs inside your own JavaScript, TypeScript or Rust program and tells your code when its AI agent keeps repeating itself, so your code can stop it.</b></p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@gubernaut/core"><img alt="npm" src="https://img.shields.io/npm/v/%40gubernaut%2Fcore?label=%40gubernaut%2Fcore&color=14307A"></a>
@@ -44,7 +44,7 @@ places:
 | Where it runs | A separate small program on your computer | Directly inside your own code |
 | What it needs | Sits in front of your network calls to the AI | Nothing extra. No network hop, no separate program |
 | What it does | Watches AND stops the call automatically | Tells you what to do. Your own code has to act on it |
-| Best for | Any program that speaks the OpenAI API, in any language | JavaScript, TypeScript or Rust programs that want the decision in-process |
+| Best for | Any program that calls the OpenAI chat completions route, in any language (the Responses API gets a 403) | JavaScript, TypeScript or Rust programs that want the decision in-process |
 
 **Keel decides. It does not act on its own.** When Keel tells you the agent is stuck, it is
 your own code's job to actually stop the call. This is the one thing Keel deliberately
@@ -69,7 +69,7 @@ Based on those three numbers, Keel decides one of three things:
 | --- | --- |
 | Everything is fine | Nothing. Let the turn continue as normal. |
 | Things are getting worse | Add a gentle nudge asking the AI to calm down. |
-| The agent is stuck in a loop | Stop the call yourself, before it is ever sent to the AI model. |
+| The agent keeps repeating itself | Break the loop. If it persists, stop the call yourself, before it is ever sent to the AI model. |
 
 Keel is a pure decision maker: the same numbers always produce the same answer, every time,
 with no guessing and no randomness involved.
